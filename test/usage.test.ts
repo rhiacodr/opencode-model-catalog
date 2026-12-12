@@ -112,6 +112,11 @@ describe("format helpers", () => {
     expect(formatTokens(10_000_000)).toBe("10M")
     expect(formatTokens(Number.NaN)).toBe("?")
   })
+  test("token unit promotion at the rounding boundary", () => {
+    expect(formatTokens(999_499)).toBe("999K")
+    expect(formatTokens(999_500)).toBe("1M")
+    expect(formatTokens(999_999)).toBe("1M")
+  })
   test("counts", () => {
     expect(formatCount(12_345)).toBe("12.3K")
     expect(formatCount(0)).toBe("0")

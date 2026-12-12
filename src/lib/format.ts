@@ -7,6 +7,8 @@ export function formatTokens(tokens: number): string {
     const millions = tokens / 1_000_000
     return `${millions >= 10 ? Math.round(millions) : trim(millions)}M`
   }
+  // 999_500..999_999 would round to "1000K"; promote to "1M" instead.
+  if (tokens >= 999_500) return `${trim(tokens / 1_000_000)}M`
   if (tokens >= 1_000) {
     const thousands = tokens / 1_000
     return `${thousands >= 10 ? Math.round(thousands) : trim(thousands)}K`
