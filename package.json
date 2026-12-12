@@ -1,6 +1,6 @@
 {
   "name": "opencode-model-catalog",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenCode V2 TUI plugin: browse every model in your catalog with developer, country of origin, pricing and free-model filters, plus account usage meters",
   "type": "module",
   "author": "rhiacodr",
