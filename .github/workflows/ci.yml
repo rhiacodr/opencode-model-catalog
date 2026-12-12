@@ -30,7 +30,9 @@ jobs:
       # One coverage run is enough; upload the lcov for tooling.
       - name: Coverage
         if: matrix.os == 'ubuntu-latest'
-        run: bun test --coverage --coverage-reporter=text,lcov
+        run: |
+          bun test --coverage
+          bun test --coverage --coverage-reporter=lcov
       - name: Upload coverage
         if: matrix.os == 'ubuntu-latest'
         uses: actions/upload-artifact@v4
