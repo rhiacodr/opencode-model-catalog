@@ -11,6 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - CI now runs on Windows as well, and the ubuntu job publishes an lcov
   coverage artifact (`bun run coverage` locally).
+- Release Please automates version bumps and CHANGELOG entries from
+  Conventional Commits; merging its release PR dispatches the publish
+  workflow at the new tag.
 
 ## [0.1.0] - 2026-12-12
 

@@ -57,5 +57,11 @@ add a `FAMILY_HINTS` pattern. Keep the table sorted roughly by country.
 
 ## Commit style
 
-Short imperative subjects (`Add provider picker`, `Fix free-tier detection`).
+Use [Conventional Commits](https://www.conventionalcommits.org/) — Release
+Please turns them into version bumps and changelog entries on merge to `main`:
+
+- `feat: ...` → minor bump (patch while below 1.0)
+- `fix: ...` → patch bump
+- `chore:`, `docs:`, `ci:`, `test: ...` → no release
+
 One logical change per PR.

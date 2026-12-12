@@ -1,0 +1,40 @@
+name: Release Please
+
+# On every merge to main: open/update a release PR with the version bump and
+# CHANGELOG entries derived from Conventional Commits. Merging that PR creates
+# the git tag and GitHub release.
+#
+# Releases created with GITHUB_TOKEN do not trigger other workflows (GitHub
+# suppresses those events), so this workflow dispatches `publish.yml` at the
+# new tag explicitly. If you switch to a PAT for release-please, the release
+# event alone would trigger publish and the dispatch step could be removed.
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+concurrency:
+  group: release-please
+  cancel-in-progress: false
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: googleapis/release-please-action@v4
+        id: release
+        with:
+          token: ${{ github.token }}
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+
+      - name: Dispatch publish workflow
+        if: steps.release.outputs.release_created == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref "${{ steps.release.outputs.tag_name }}"
