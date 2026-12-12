@@ -16,6 +16,7 @@
   ],
   "packages": {
     ".": {
+      "package-name": "opencode-model-catalog",
       "changelog-path": "CHANGELOG.md"
     }
   }
