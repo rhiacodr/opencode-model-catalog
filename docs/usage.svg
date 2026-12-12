@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+  <rect width="1100" height="560" rx="10" fill="#1e1e2e" stroke="#45475a"/>
+  <rect width="1100" height="34" rx="10" fill="#181825"/>
+  <rect y="24" width="1100" height="10" fill="#181825"/>
+  <circle cx="20" cy="17" r="5" fill="#f38ba8"/>
+  <circle cx="38" cy="17" r="5" fill="#f9e2af"/>
+  <circle cx="56" cy="17" r="5" fill="#a6e3a1"/>
+  <text x="550.0" y="22" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" fill="#6c7086">opencode-model-catalog · Usage</text>
+<text x="26" y="68" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">[ Models ] </tspan><tspan fill="#cdd6f4"> Usage </tspan></text>
+<text x="1074" y="68" text-anchor="end" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" fill="#6c7086">workspace: Personal · updated just now</text>
+<text x="26" y="89" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">console: https://opencode.ai/workspace/ws_123/usage</tspan></text>
+<text x="26" y="110" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#313244">──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</tspan></text>
+<text x="26" y="131" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"></text>
+<text x="26" y="152" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#cdd6f4">Subscription · OpenCode Go</tspan></text>
+<text x="26" y="173" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">  rolling  </tspan><tspan fill="#f9e2af">█████████████████░░░</tspan><tspan fill="#cdd6f4">  84% used · 16% left</tspan><tspan fill="#6c7086"> · resets in 2h 14m → 18:32</tspan></text>
+<text x="26" y="194" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">  weekly   </tspan><tspan fill="#a6e3a1">██████░░░░░░░░░░░░░░</tspan><tspan fill="#cdd6f4">  31% used · 69% left</tspan><tspan fill="#6c7086"> · resets in 2d 4h → 12-15 09:00</tspan></text>
+<text x="26" y="215" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">  monthly  </tspan><tspan fill="#a6e3a1">██░░░░░░░░░░░░░░░░░░</tspan><tspan fill="#cdd6f4">  12% used · 88% left</tspan><tspan fill="#6c7086"> · resets in 19d → 01-01 00:00</tspan></text>
+<text x="26" y="236" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"></text>
+<text x="26" y="257" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#cdd6f4">Budgets</tspan></text>
+<text x="26" y="278" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#cdd6f4">  main      </tspan><tspan fill="#a6e3a1">██████░░░░░░</tspan><tspan fill="#cdd6f4">  $3.20 / $10</tspan><tspan fill="#a6e3a1">  $6.80 left</tspan><tspan fill="#6c7086"> · resets in 12d → 12-24 00:00</tspan></text>
+<text x="26" y="299" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">            combined · per model · all models</tspan></text>
+<text x="26" y="320" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">    Grok Code Fast 1                      </tspan><tspan fill="#6c7086">$2.10 spent · $7.90 left</tspan></text>
+<text x="26" y="341" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">    Claude Sonnet 4.5                     </tspan><tspan fill="#6c7086">$1.10 spent · $8.90 left</tspan></text>
+<text x="26" y="362" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"></text>
+<text x="26" y="383" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">  this session: $0.42 · 12.3K in / 2.1K out</tspan></text>
+<text x="26" y="404" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"></text>
+<text x="26" y="425" font-family="'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" xml:space="preserve"><tspan fill="#6c7086">  j/k select · enter jump · r refresh · esc close</tspan></text>
+</svg>

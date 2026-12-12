@@ -10,6 +10,14 @@ your account's usage meters and budgets on a second tab.
 
 > Community plugin, not affiliated with the OpenCode project.
 
+## Preview
+
+![Models panel](docs/models.svg)
+![Usage tab](docs/usage.svg)
+
+The images are rendered previews of the panel layout. Record a live demo GIF
+with `vhs docs/demo.tape` (the tape comments list its requirements).
+
 ## Features
 
 - **Model catalog** — every model available to your instance, with provider,

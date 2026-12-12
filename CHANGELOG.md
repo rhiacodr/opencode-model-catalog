@@ -14,6 +14,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Release Please automates version bumps and CHANGELOG entries from
   Conventional Commits; merging its release PR dispatches the publish
   workflow at the new tag.
+- `docs/models.svg` and `docs/usage.svg` panel previews, plus
+  `docs/demo.tape` for recording a live demo GIF with vhs.
 
 ## [0.1.0] - 2026-12-12
 
