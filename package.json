@@ -1,0 +1,65 @@
+{
+  "name": "opencode-model-catalog",
+  "version": "0.1.0",
+  "description": "OpenCode V2 TUI plugin: browse every model in your catalog with developer, country of origin, pricing and free-model filters, plus account usage meters",
+  "type": "module",
+  "author": "rhiacodr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rhiacodr/opencode-model-catalog.git"
+  },
+  "homepage": "https://github.com/rhiacodr/opencode-model-catalog#readme",
+  "bugs": {
+    "url": "https://github.com/rhiacodr/opencode-model-catalog/issues"
+  },
+  "exports": {
+    "./tui": "./dist/tui.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "coverage": "bun test --coverage",
+    "check": "bun run typecheck && bun test",
+    "prepack": "bun run build",
+    "prepublishOnly": "bun run check"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.4.3",
+    "@opencode/theme": "2.4.3"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.5.14",
+    "@opentui/solid": ">=0.5.14",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opentui/core": "0.5.14",
+    "@opentui/solid": "0.5.14",
+    "@types/bun": "^1.2.0",
+    "solid-js": "1.9.12",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "models",
+    "catalog",
+    "free-models",
+    "usage",
+    "pricing"
+  ],
+  "license": "MIT",
+  "engines": {
+    "opencode": ">=2.4.0 <3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
